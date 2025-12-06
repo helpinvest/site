@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Página Inicial HelpInvest</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ffd900",
+              "background-light": "#f8f8f5",
+              "background-dark": "#121212",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-white"
+  >
+    <div class="relative flex min-h-screen w-full flex-col">
+      <!-- TopNavBar -->
+      <header
+        class="sticky top-0 z-50 flex items-center justify-center border-b border-white/10 bg-background-dark/80 px-4 py-3 backdrop-blur-md"
+      >
+        <div class="flex w-full max-w-6xl items-center justify-between">
+          <div class="flex items-center gap-4">
+            <div class="size-6 text-primary">
+              <img src="./img/logo320x320.png" />
+            </div>
+            <h2 class="text-white text-xl font-bold">HelpInvest</h2>
+          </div>
+          <nav class="hidden items-center gap-8 md:flex">
+            <a
+              class="text-white/80 hover:text-white text-sm font-medium transition-colors"
+              href="termos-uso.html"
+              >Termos de Uso e Privacidade</a
+            >
+            <!-- <a
+              class="text-white/80 hover:text-white text-sm font-medium transition-colors"
+              href="#"
+              >Funcionalidades</a
+            >
+            <a
+              class="text-white/80 hover:text-white text-sm font-medium transition-colors"
+              href="#"
+              >Contato</a
+            > -->
+          </nav>
+          <button
+            class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold transition-opacity hover:opacity-90"
+          >
+            <span class="truncate">Comece Agora</span>
+          </button>
+        </div>
+      </header>
+      <main class="flex flex-1 flex-col items-center">
+        <div class="w-full max-w-6xl px-4">
+          <!-- HeroSection -->
+          <section class="py-20 text-center md:py-32">
+            <div class="flex flex-col items-center gap-6">
+              <h1
+                class="text-4xl font-black leading-tight tracking-tighter md:text-6xl"
+              >
+                Seu assistente inteligente para investimentos
+              </h1>
+              <h2
+                class="max-w-3xl text-base font-normal text-white/70 md:text-xl"
+              >
+                Simplificamos a gestão financeira e o mercado de ações para que
+                você possa investir com confiança e inteligência.
+              </h2>
+              <button
+                class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-dark text-base font-bold transition-opacity hover:opacity-90"
+              >
+                <span class="truncate">Saiba Mais</span>
+              </button>
+            </div>
+          </section>
+          <!-- About Section -->
+          <section class="py-16 md:py-24">
+            <div
+              class="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center"
+            >
+              <h2
+                class="text-3xl font-bold leading-tight tracking-tight md:text-4xl"
+              >
+                Descomplicando o mercado financeiro para você
+              </h2>
+              <p
+                class="text-base font-normal leading-normal text-white/70 md:text-lg"
+              >
+                HelpInvest é a plataforma ideal para quem está começando ou quer
+                aprimorar seus conhecimentos. Nossa missão é oferecer
+                ferramentas poderosas e conteúdo educativo de forma simples e
+                acessível.
+              </p>
+            </div>
+          </section>
+          <!-- FeatureSection -->
+          <section class="py-16 md:py-24">
+            <div class="flex flex-col gap-12">
+              <div class="flex flex-col items-start gap-4">
+                <h1
+                  class="text-3xl font-bold leading-tight tracking-tight md:text-4xl"
+                >
+                  Tudo que você precisa em um só lugar
+                </h1>
+                <p
+                  class="max-w-3xl text-base font-normal leading-normal text-white/70 md:text-lg"
+                >
+                  Explore as ferramentas que vão transformar a sua maneira de
+                  investir.
+                </p>
+              </div>
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                <div
+                  class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6"
+                >
+                  <div class="text-primary">
+                    <span class="material-symbols-outlined text-4xl"
+                      >smart_toy</span
+                    >
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-lg font-bold">Chat IA</h2>
+                    <p class="text-sm font-normal text-white/60">
+                      Tire suas dúvidas sobre o mercado com nosso assistente
+                      virtual 24/7.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6"
+                >
+                  <div class="text-primary">
+                    <span class="material-symbols-outlined text-4xl"
+                      >newspaper</span
+                    >
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-lg font-bold">Notícias em Tempo Real</h2>
+                    <p class="text-sm font-normal text-white/60">
+                      Receba as últimas notícias e análises que impactam seus
+                      investimentos.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6"
+                >
+                  <div class="text-primary">
+                    <span class="material-symbols-outlined text-4xl"
+                      >groups</span
+                    >
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-lg font-bold">Comunidade Ativa</h2>
+                    <p class="text-sm font-normal text-white/60">
+                      Conecte-se com outros investidores, troque ideias e
+                      estratégias.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6"
+                >
+                  <div class="text-primary">
+                    <span class="material-symbols-outlined text-4xl"
+                      >inventory_2</span
+                    >
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-lg font-bold">Produtos de Investimento</h2>
+                    <p class="text-sm font-normal text-white/60">
+                      Acesse uma carteira diversificada de produtos selecionados
+                      para o seu perfil.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Screenshots Section -->
+          <!-- Screenshots Section -->
+          <section class="py-16 md:py-24">
+            <div class="flex flex-col items-center gap-8 text-center">
+              <h2
+                class="text-3xl font-bold leading-tight tracking-tight md:text-4xl"
+              >
+                Conheça o HelpInvest por dentro
+              </h2>
+              <div class="grid w-full grid-cols-1 gap-6 md:grid-cols-3">
+                <div
+                  class="aspect-[3/4] rounded-xl bg-white/5 flex items-center justify-center overflow-hidden"
+                  data-alt="Placeholder for app screenshot 1"
+                >
+                  <img
+                    src="./img/home.png"
+                    class="max-h-full max-w-full object-contain"
+                    alt="Tela inicial do HelpInvest"
+                  />
+                </div>
+                <div
+                  class="aspect-[3/4] rounded-xl bg-white/5 flex items-center justify-center overflow-hidden"
+                  data-alt="Placeholder for app screenshot 2"
+                >
+                  <img
+                    src="./img/recomendacoes2.png"
+                    class="max-h-full max-w-full object-contain"
+                    alt="Tela de recomendações do HelpInvest 2"
+                  />
+                </div>
+                <div
+                  class="aspect-[3/4] rounded-xl bg-white/5 flex items-center justify-center overflow-hidden"
+                  data-alt="Placeholder for app screenshot 3"
+                >
+                  <img
+                    src="./img/recomendacoes3.png"
+                    class="max-h-full max-w-full object-contain"
+                    alt="Tela de recomendações do HelpInvest 3"
+                  />
+                </div>
+                <div
+                  class="aspect-[4/4] rounded-xl bg-white/5 flex items-center justify-center overflow-hidden"
+                  data-alt="Placeholder for app screenshot 4"
+                >
+                  <img
+                    src="./img/recomendacoes4.png"
+                    class="max-h-full max-w-full object-contain"
+                    alt="Tela de recomendações do HelpInvest 4"
+                  />
+                </div>
+                <div
+                  class="aspect-[4/4] rounded-xl bg-white/5 flex items-center justify-center overflow-hidden"
+                  data-alt="Placeholder for app screenshot 5"
+                >
+                  <img
+                    src="./img/recomendacoes5.png"
+                    class="max-h-full max-w-full object-contain"
+                    alt="Tela de recomendações do HelpInvest 5"
+                  />
+                </div>
+                <div
+                  class="aspect-[4/4] rounded-xl bg-white/5 flex items-center justify-center overflow-hidden"
+                  data-alt="Placeholder for app screenshot 6"
+                >
+                  <img
+                    src="./img/comunidade.png"
+                    class="max-h-full max-w-full object-contain"
+                    alt="Tela de comunidade do HelpInvest"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Download CTA Section -->
+          <section class="py-16 md:py-24">
+            <div
+              class="flex flex-col items-center gap-8 rounded-xl bg-white/5 p-10 text-center md:p-16"
+            >
+              <h2
+                class="text-3xl font-bold leading-tight tracking-tight md:text-4xl"
+              >
+                Comece a investir com inteligência hoje mesmo.
+              </h2>
+              <div class="flex flex-col items-center gap-4 sm:flex-row">
+                <button
+                  class="flex h-12 w-48 cursor-pointer items-center justify-center gap-2 rounded-lg bg-white text-black text-sm font-bold transition-opacity hover:opacity-90"
+                >
+                  <svg
+                    class="h-6 w-6"
+                    fill="currentColor"
+                    viewbox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M4.248 22.251L15.42 12.272 4.248 2.293c-.09-.08-.108-.21-.049-.318.06-.11.178-.175.3-.175h1.765c.102 0 .198.05.258.132l12.216 10.02a.25.25 0 0 1 0 .428L6.522 22.414a.31.31 0 0 1-.258.132H4.5c-.122 0-.24-.065-.3-.175a.309.309 0 0 1 .048-.32Z"
+                    ></path>
+                  </svg>
+                  <span>Play Store</span>
+                </button>
+                <button
+                  class="flex h-12 w-48 cursor-not-allowed items-center justify-center gap-2 rounded-lg bg-white/10 text-white/50 text-sm font-bold"
+                >
+                  <svg
+                    class="h-6 w-6"
+                    fill="currentColor"
+                    viewbox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M18.82 19.347c-.503 0-.986-.17-1.74-.511-.745-.341-1.21-.511-1.887-.511-.687 0-1.24.17-1.81.511-.627.341-1.12.511-1.76.511-1.463 0-2.584-.964-3.83-2.193-1.352-1.34-2.14-2.92-2.14-4.842 0-1.83.696-3.348 2.01-4.724 1.042-1.076 2.254-1.684 3.733-1.684.716 0 1.342.233 1.83.588.468.324.765.588 1.149.588.355 0 .71-.264 1.119-.588.593-.41 1.258-.646 1.944-.646 1.23 0 2.4.556 3.425 1.58.428.43.765.923.978 1.48.063.15.027.32-.089.438l-.3.3c-.108.107-.28.125-.42.042-.396-.233-.82-.387-1.29-.387-.793 0-1.362.333-1.89.824-.618.588-1.026 1.35-1.026 2.376 0 1.054.437 1.872 1.054 2.453.6.588 1.18.852 1.89.852.488 0 .913-.155 1.29-.388.14-.083.312-.065.42.042l.3.3c.116.118.152.288.089.438-.437 1.1-1.28 1.918-2.316 2.495-.716.41-1.432.618-2.226.618Zm-6.527-14.53c-.036-1.545.97-2.81 2.217-2.81.252 0 .495.06.72.18-.324.87-.9 1.6-1.685 2.12-.495.333-.99.5-1.524.522a.455.455 0 0 1-.272-.036.425.425 0 0 1-.228-.354.41.41 0 0 1 .012-.12Z"
+                    ></path>
+                  </svg>
+                  <span>Em breve na App Store</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+      <!-- Footer -->
+      <footer
+        class="flex justify-center border-t border-white/10 bg-background-dark px-4 py-12"
+      >
+        <div
+          class="flex w-full max-w-6xl flex-col items-center gap-8 text-center md:flex-row md:items-start md:justify-between md:text-left"
+        >
+          <div class="flex flex-col items-center gap-4 md:items-start">
+            <div class="flex items-center gap-2">
+              <div class="size-6 text-primary">
+                <svg
+                  fill="currentColor"
+                  viewbox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M19.782 10.865a.499.499 0 0 0-.585.034l-5.022 4.293-2.35-1.958a.5.5 0 0 0-.642.028l-4.502 3.998a.5.5 0 0 0 .32.873h16.004a.5.5 0 0 0 .321-.873l-3.544-3.4Z"
+                  ></path>
+                  <path
+                    d="M11.998 1.907a1 1 0 0 0-.79.39L4.41 9.143a1 1 0 0 0-.202.854l1.6 5.594A1 1 0 0 0 6.784 16.5h10.432a1 1 0 0 0 .976-.909l1.6-5.594a1 1 0 0 0-.202-.854L12.788 2.296a1 1 0 0 0-.79-.389Zm-2.3 8.87a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Zm7.001 0a1.5 1.5 0 1 1-3.001.001A1.5 1.5 0 0 1 16.7 10.777Z"
+                  ></path>
+                  <path
+                    d="M20.5 19.5h-17a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h17a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5Z"
+                  ></path>
+                </svg>
+              </div>
+              <h2 class="text-xl font-bold">HelpInvest</h2>
+            </div>
+            <p class="text-sm text-white/60">
+              © 2025 HelpInvest. Todos os direitos reservados.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-bold">Navegação</h3>
+            <a
+              class="text-sm text-white/60 hover:text-white transition-colors"
+              href="#"
+              >Sobre</a
+            >
+            <a
+              class="text-sm text-white/60 hover:text-white transition-colors"
+              href="#"
+              >Funcionalidades</a
+            >
+            <a
+              class="text-sm text-white/60 hover:text-white transition-colors"
+              href="#"
+              >Contato</a
+            >
+          </div>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-bold">Legal</h3>
+            <a
+              class="text-sm text-white/60 hover:text-white transition-colors"
+              href="#"
+              >Termos de Serviço</a
+            >
+            <a
+              class="text-sm text-white/60 hover:text-white transition-colors"
+              href="#"
+              >Política de Privacidade</a
+            >
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
